@@ -10,10 +10,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Restore source archive
+      - name: Restore BirdLab source
         run: |
-          base64 --decode birdlab-source.zip.b64 > /tmp/birdlab-source.zip
-          unzip -o /tmp/birdlab-source.zip
+          unzip -o BirdLab-source.zip
           cp -a BirdLab/. .
       - uses: actions/setup-java@v4
         with:
